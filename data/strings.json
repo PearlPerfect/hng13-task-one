@@ -1,0 +1,92 @@
+[
+  {
+    "id": "d1ffaf0265bbf7e10a65fae67307ad446f9afa562a851428d004e5b682c448d7",
+    "value": "rather",
+    "properties": {
+      "length": 6,
+      "is_palindrome": false,
+      "word_count": 1,
+      "unique_characters": 5,
+      "character_frequency_map": {
+        "r": 2,
+        "a": 1,
+        "t": 1,
+        "h": 1,
+        "e": 1
+      },
+      "sha256_hash": "d1ffaf0265bbf7e10a65fae67307ad446f9afa562a851428d004e5b682c448d7"
+    },
+    "created_at": "2025-10-21T01:52:16.467Z"
+  },
+  {
+    "id": "26e3b2a5dc54dd5812fe7e6917172e2c9a70c72a0f5d2e97a5b8eb90434b7ffa",
+    "value": "pearl",
+    "properties": {
+      "length": 5,
+      "is_palindrome": false,
+      "word_count": 1,
+      "unique_characters": 5,
+      "character_frequency_map": {
+        "p": 1,
+        "e": 1,
+        "a": 1,
+        "r": 1,
+        "l": 1
+      },
+      "sha256_hash": "26e3b2a5dc54dd5812fe7e6917172e2c9a70c72a0f5d2e97a5b8eb90434b7ffa"
+    },
+    "created_at": "2025-10-21T01:52:34.480Z"
+  },
+  {
+    "id": "bea359bea8f7d88ecff298e31876c7206ca36df3e5344293020ea745f9577378",
+    "value": "civic",
+    "properties": {
+      "length": 5,
+      "is_palindrome": true,
+      "word_count": 1,
+      "unique_characters": 3,
+      "character_frequency_map": {
+        "c": 2,
+        "i": 2,
+        "v": 1
+      },
+      "sha256_hash": "bea359bea8f7d88ecff298e31876c7206ca36df3e5344293020ea745f9577378"
+    },
+    "created_at": "2025-10-21T01:53:40.594Z"
+  },
+  {
+    "id": "765cc52b3dbc1bb8ec279ef9c8ec3d0f251c0c92a6ecdc1870be8f7dc7538b21",
+    "value": "madam",
+    "properties": {
+      "length": 5,
+      "is_palindrome": true,
+      "word_count": 1,
+      "unique_characters": 3,
+      "character_frequency_map": {
+        "m": 2,
+        "a": 2,
+        "d": 1
+      },
+      "sha256_hash": "765cc52b3dbc1bb8ec279ef9c8ec3d0f251c0c92a6ecdc1870be8f7dc7538b21"
+    },
+    "created_at": "2025-10-21T01:53:53.930Z"
+  },
+  {
+    "id": "d9a2348aeb12849ce4c2705b9fd9cb37bba0aab18fc824f6491b6dc28b25eeaa",
+    "value": "Uyai",
+    "properties": {
+      "length": 4,
+      "is_palindrome": false,
+      "word_count": 1,
+      "unique_characters": 4,
+      "character_frequency_map": {
+        "U": 1,
+        "y": 1,
+        "a": 1,
+        "i": 1
+      },
+      "sha256_hash": "d9a2348aeb12849ce4c2705b9fd9cb37bba0aab18fc824f6491b6dc28b25eeaa"
+    },
+    "created_at": "2025-10-21T09:50:42.140Z"
+  }
+]
